@@ -1,0 +1,7 @@
+{
+  "name": "Black Panther Casino",
+  "description": "A professional-grade casino platform featuring JetX, Keno, Mines, and Color Spin with manual payment verification for CBE, Telebirr, M-Pesa, and Kacha.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
